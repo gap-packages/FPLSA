@@ -69,7 +69,7 @@ code. You do this by typing
 
     make
 
-If there were no error, then all C sources should have been compiled
+If there were no errors, then all C sources should have been compiled
 and a binary executable been built.  If you now enter GAP, type
 
     gap> LoadPackage( "fplsa" );

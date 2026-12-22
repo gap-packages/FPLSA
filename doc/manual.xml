@@ -162,7 +162,7 @@ the following components are used.
 <P/>
 In order to be able to run the <C>fplsa</C> program successfully, it might be
 necessary
-to customize the parameters that control the memory the the program uses, 
+to customize the parameters that control the memory the program uses, 
 to suit the computer the user is working on. In particular if the program exits
 with an error message of the form: <C>Error, the process did not succeed</C>,
 then it may be necessary to change these parameters.
