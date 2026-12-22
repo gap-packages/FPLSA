@@ -1,4 +1,4 @@
-This is some remarks co. FPLSA
+These are some remarks co. FPLSA
 
 1. Files
 
@@ -29,19 +29,19 @@ rel2;
 rel3.
 
 Because all alternatives are distinguished by the 1st letter X = G,W,.., 
-you can write between X and : everything what you want
-(except of : of course). Besides you can use comments <...> in
+you can write between X and : everything that you want
+(except for : of course). Besides you can use comments <...> in
 any place (this comment you can use in fplsa4.ini also).
-You can omit any above item except of Generators, because
-without generators the task looses any sense.
+You can omit any above item except for Generators, because
+without generators the task loses any sense.
 If you omit Weights, the program sets all them = 1.
 If you omit Limiting weight, the program asks for it.
 If you omit relations, the program computes free algebra
 (infinite-dimensional in most cases).
 Pre- or postfix "-" at generator in the Generator item indicates that 
-this generator is odd one (Mitya Leites hates "-" before generators).
+this generator is an odd one (Mitya Leites hates "-" before generators).
 If the item Relations is the last one  you can instead of "." after last
-relation type ";" as well. rel1, rel2,... are Lie polynomial in
+relation type ";" as well. rel1, rel2,... are Lie polynomials in
 standard bracket notation. As a multiplication sign the blank " "
 (or several blanks or "new line" or "tab") is used. For scalar
 (parametric) polynomials the sign "^" is used before degree.
@@ -66,10 +66,10 @@ some unknown for me UNIX methods.
 2. Compilation control
 
 Keep in mind that compiling with optimization level -O3 by GNU C
-compiler gives revealed error in one of the task, though it makes  !!!
-considerably faster code (about 50% faster) comparing even with
+compiler gives revealed error in one of the tasks, though it makes  !!!
+considerably faster code (about 50% faster) compared even with
 -O2. (Perhaps there are tasks for which -O2 also gives wrong results)   
-     Note. Now the program computes that task, but the bug exist in
+     Note. Now the program computes that task, but the bug exists in
            a hidden form.
 You can control the compilation setting on or off (or changing values
 if they are there) the following constants (I'll omit #define before them): 
@@ -83,7 +83,7 @@ INTEGER_ALLOCATION_CHECK - controls allocation of heap memory for big
 POLY_ARRAY_ALLOCATION_CHECK - controls allocation in stack of working arrays
     for scalar polynomial functions (For problems with parameters).  
 INTEGER_MAX_SIZE - reports maximum size of big integer (in 2byte limbs)
-    arose in the computation (if it is interesting for you) 
+    arising in the computation (if it is interesting for you) 
 ECHO_TO_SCREEN - prints to the screen everything the program writes
     in files *.ses and *.gap. As experience shows it takes rather much
     time.
@@ -91,13 +91,13 @@ ECHO_TO_SCREEN - prints to the screen everything the program writes
           program requests for name of file and limiting weight,
           so you have to set file name in command line and limiting
           weight in input file (or guess when to type them). 
-DEBUG, MEMORY, D_* - set on debugging and checking possible memory lost,
+DEBUG, MEMORY, D_* - set on debugging and checking possible memory loss,
     too difficult to explain how to use these abilities. They are useful
     rather for me. 
 LEFT_COMMENT, RIGHT_COMMENT, SUBSCRIPT_INPUT_SIGN, ODD_GENERATOR_INPUT_SIGN
     - left and right comment signs for *.ini and input files, 
     signs for subscript and odd generator indication at input,
-    currently these constants are '<', '>', '_', '-' correspondently.
+    currently these constants are '<', '>', '_', '-' respectively.
     You can change them if you prefer others.
 GAP_NAME_SIZE - maximum length of GAP variable (like FPLSA.algebra etc.)
     should not exceed this constant - 1. Currently GAP_NAME_SIZE = 64,
@@ -125,16 +125,16 @@ blanks as it is.
  
 Crude time: - The GNU C uses one 32bit word to count clock ticks.
 The number of ticks per second is very large (I don't remember, but
-it seems to be 1 000 000). So that word allows to keep values of time
+it seems to be 1 000 000). So that word allows one to keep values of time
 no more than about 1 hour or so. I consider this as a bug of GNU C
 developers. For long times you have to set Crude time: Yes.
-This will cause an uncertainty increasing true time for several minutes 
+This will cause an uncertainty increasing true time by several minutes 
 per day (not essential error for long tasks).
 
 Put ...: - to print or not to print different output items.
 
 Left normed output: - provides more compact and structured,
-  comparing with standard brackets, output form for Lie monomials.
+  compared with standard brackets, output form for Lie monomials.
   Sometimes it is convenient, esp. for high order commutators.
 
 GAP output basis: - to write in *.gap file basis words.
@@ -171,7 +171,7 @@ Lie monomial table size: - Size of table for Lie monomials (commutators
 Node Lie term size: Node scalar factor size: Node scalar term size:
   - The program uses 3 types of lists for different purposes and with 
   different sizes of nodes. The above settings determine the sizes of 
-  pools for storing correspondent free nodes.
+  pools for storing corresponding free nodes.
 
 OutLine size: - size of working array for preparing one line of 2D
   output. This array contains some controlling symbols indicating
@@ -218,7 +218,7 @@ Scalar monomial is a list of scalar factors.
 Scalar factor contains the fields:
 1.Degree of parameter,
 2.Index number of parameter,
- Attention!!! You have to swap these above fields for "big ending"
+ Attention!!! You have to swap these above fields for "big endian"
  computers (like SUN for example), because I combined them in one word
  for fast comparing in the process of polynomial addition,
 3.Pointer to the next scalar factor.
@@ -234,7 +234,7 @@ Element of Lie monomial table contains the following fields:
 6. 23 bits for index of basis word or inversed index of relation
    if this monomial is leading for some relation,
 7. 8 bits for monomial weight.
-(Of course, you can change this bits distribution, e.g, if there are
+(Of course, you can change this bit distribution, e.g, if there are
 too large weights you can increase the bit field for them decreasing
 the bit field for index of basis element, this field seems to be too
 large: what can you do with 2^23-dimensional algebra. The sum of bits
